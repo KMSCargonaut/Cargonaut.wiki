@@ -4,13 +4,13 @@ Dies ist die Wiki-Seite für das Projekt **Cargonaut**.
 
 Hier finden sie alle nötigen Informationen zu unserem Projekt:
  - [Allgemeines](https://github.com/KMSCargonaut/Cargonaut/wiki/Allgemeines)
- - Technologien
+ - [Technologien](https://github.com/KMSCargonaut/Cargonaut/wiki/Technologien)
    - Entwicklung
    - Organisation
- - Konzept
+ - [Konzept](https://github.com/KMSCargonaut/Cargonaut/wiki/Konzept)
    - Wireframes
    - Mockups
- - Probleme
+ - [Probleme](https://github.com/KMSCargonaut/Cargonaut/wiki/Probleme)
 
 
 ## Hintergrundinformationen
