@@ -19,7 +19,7 @@ Hier finden sie alle nötigen Informationen zu unserem Projekt:
 **Modul**: Konzepte moderner Softwareentwicklung  
 **Dozent**: Lukas Kimpel (lukas.kimpel@mni.thm.de)
 
-## Enwtickler
+## Entwickler
 
  - Serageldin El-Khodary
  - Niklas Thy
