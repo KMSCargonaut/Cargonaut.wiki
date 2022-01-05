@@ -3,7 +3,7 @@
 Dies ist die Wiki-Seite für das Projekt **Cargonaut**.
 
 Hier finden sie alle nötigen Informationen zu unserem Projekt:
- - Allgemeines
+ - [Allgemeines](https://github.com/KMSCargonaut/Cargonaut/wiki/Allgemeines)
  - Technologien
    - Entwicklung
    - Organisation
