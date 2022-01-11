@@ -1,5 +1,10 @@
 # Konzept
 
-## Wireframes
+## Wireframes & Mockups
+### Wireframes
+### Mockups
 
-## Mockups
+
+## Domänen- & Klassendiagramm
+### Domänendiagramm
+### Klassendiagramm
