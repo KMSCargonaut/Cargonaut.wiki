@@ -7,6 +7,6 @@
 
 ## Domänen- & Klassendiagramm
 ### Domänendiagramm
-![Domänendiagramm Cargonaut](https://cdn.discordapp.com/attachments/915614584608542781/930387038514085888/unknown.png)
+![Domänendiagramm Cargonaut](https://cdn.discordapp.com/attachments/915614584608542781/930428674568769616/unknown.png)
 
 ### Klassendiagramm
