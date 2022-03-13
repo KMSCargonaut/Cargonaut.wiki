@@ -1,5 +1,3 @@
-# Konzept
-
 ## Wireframes & Mockups
 ### Wireframes
 Folgen zur Projektabgabe 20.03
