@@ -5,7 +5,7 @@
 Folgen zur Projektabgabe 20.03
 
 ### Mockups
-Folgen zur Projektabgabe 20.03
+Der Link zu unseren [Mockups](https://xd.adobe.com/view/d566f0bd-f376-4e0b-a9da-c006ecc99592-8035/)
 
 
 
